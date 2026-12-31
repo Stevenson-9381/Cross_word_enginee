@@ -1,0 +1,224 @@
+{
+  "puzzle_id": "puzzle-2023-09-13",
+  "news_date": "2023-09-13",
+  "grid": [
+    "#LIZZY###",
+    "S#S###M##",
+    "CHAMONIX#",
+    "H#B###C#M",
+    "I#E###H#I",
+    "D#L#MOEHL",
+    "E#L###L#L",
+    "##E#####E",
+    "###HAWKER"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "LIZZY",
+      "clue": "Hawker who recalls her mother’s 2005 victory",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ISABELLE",
+      "clue": "Daughter who now directs the mountain marathon",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "SCHIDE",
+      "clue": "2022 women’s champion who says ‘you don’t use UTMB as a training race’",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "MICHEL",
+      "clue": "Founder who still runs the event in his late sixties",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CHAMONIX",
+      "clue": "Alpine town where the ultra‑trail kicks off each summer",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "MILLER",
+      "clue": "Donut‑handing racer who finished just after Walmsley",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MOEHL",
+      "clue": "First female finisher who later became a coach",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "HAWKER",
+      "clue": "Surname of the veteran runner’s daughter mentioned",
+      "topic": "sports",
+      "source": {
+        "title": "Welcome to the world's biggest, wildest trail race",
+        "url": "https://www.bbc.co.uk/sport/66747975?at_medium=RSS&at_campaign=rss",
+        "published_date": "2023-09-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LIZZY"
+        },
+        {
+          "word": "2D",
+          "guess": "ISABELLE"
+        },
+        {
+          "word": "3D",
+          "guess": "SCHIDE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "MILLER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    }
+  ]
+}

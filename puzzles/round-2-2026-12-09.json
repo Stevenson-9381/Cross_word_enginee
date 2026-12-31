@@ -1,0 +1,228 @@
+{
+  "puzzle_id": "round-2-2026-12-09",
+  "news_date": "2026-12-09",
+  "grid": [
+    "#########",
+    "###W#R#K#",
+    "#UNITARY#",
+    "#K#N#Y#I#",
+    "#R#T#N#V#",
+    "#A#E#E##T",
+    "LIBRARY#N",
+    "#N######A",
+    "BENGALURU"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "WINTER",
+      "clue": "Season framing the ongoing conflict‑driven tech scramble",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech Life",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "RAYNER",
+      "clue": "Surname of the minister who paused several restructuring proposals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Councils say local government shake-up has cost millions and delayed decisions",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "KYIV",
+      "clue": "Capital where AI officers are keeping services afloat amid conflict",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech Life",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "UNITARY",
+      "clue": "Proposed single‑tier authority model replacing two‑tier councils",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Councils say local government shake-up has cost millions and delayed decisions",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "UKRAINE",
+      "clue": "Nation accelerating artificial‑intelligence deployment for public aid",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech Life",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "TNAU",
+      "clue": "Abbrev for the university that built a 60 kg‑per‑hour soap‑nut sheller",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A resurgence for the soap that grows on trees",
+        "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LIBRARY",
+      "clue": "Public service some fear could be split by the reorganisation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Councils say local government shake-up has cost millions and delayed decisions",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BENGALURU",
+      "clue": "Southern Indian city where a soap‑nut entrepreneur labs new extracts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A resurgence for the soap that grows on trees",
+        "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ESTONIA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "UNITARY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "6A",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "NCSU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "UNITARY"
+        },
+        {
+          "word": "2D",
+          "guess": "RAYNER"
+        },
+        {
+          "word": "7A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV"
+        },
+        {
+          "word": "4D",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "5D",
+          "guess": "TNAU"
+        },
+        {
+          "word": "1D",
+          "guess": "WINTER"
+        },
+        {
+          "word": "6A",
+          "guess": "LIBRARY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

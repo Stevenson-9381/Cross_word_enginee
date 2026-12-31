@@ -1,0 +1,149 @@
+{
+  "puzzle_id": "grid-test-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "SINGER###",
+    "U########",
+    "MEDAL#C##",
+    "M##C##O##",
+    "I##TENNIS",
+    "T##O##C##",
+    "#STRIKER#",
+    "######R##",
+    "#MARKET##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SINGER",
+      "clue": "Vocalist touring stadiums this season",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sample headline for singer",
+        "url": "https://example.com/sample/singer",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SUMMIT",
+      "clue": "High-level meeting between world leaders",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sample headline for summit",
+        "url": "https://example.com/sample/summit",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MEDAL",
+      "clue": "Podium prize awarded to the top finisher",
+      "topic": "sports",
+      "source": {
+        "title": "Sample headline for medal",
+        "url": "https://example.com/sample/medal",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "ACTOR",
+      "clue": "Screen performer taking on a lead role",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sample headline for actor",
+        "url": "https://example.com/sample/actor",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "CONCERT",
+      "clue": "Live musical show in an arena",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sample headline for concert",
+        "url": "https://example.com/sample/concert",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "TENNIS",
+      "clue": "Racket sport played on grass or clay",
+      "topic": "sports",
+      "source": {
+        "title": "Sample headline for tennis",
+        "url": "https://example.com/sample/tennis",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "STRIKER",
+      "clue": "Forward charged with scoring goals",
+      "topic": "sports",
+      "source": {
+        "title": "Sample headline for striker",
+        "url": "https://example.com/sample/striker",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MARKET",
+      "clue": "Place where shares and commodities trade",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sample headline for market",
+        "url": "https://example.com/sample/market",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    }
+  ]
+}

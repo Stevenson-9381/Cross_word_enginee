@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1-2026-11-28",
+  "news_date": "2026-11-28",
+  "grid": [
+    "#######E#",
+    "T#N##CES#",
+    "I#A####P#",
+    "K#S####O#",
+    "THATCHER#",
+    "O####E#T#",
+    "K##GTA#S#",
+    "#####R###",
+    "#QUANTUM#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ESPORTS",
+      "clue": "Digital competition highlighted in a Paris‑based world cup recap",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "TIKTOK",
+      "clue": "Short video platform that the new premier hopes will win over youngsters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+        "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "NASA",
+      "clue": "Agency whose scientists were chased across Iceland for a solar event",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "CES",
+      "clue": "Annual Las Vegas expo where the latest 2026 gadgets were unveiled",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "THATCHER",
+      "clue": "Former leader once phoned a Radio 2 DJ for a chat",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+        "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "HEART",
+      "clue": "Organ whose 3‑D imaging now guides precise surgical procedures",
+      "topic": "other",
+      "source": {
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "GTA",
+      "clue": "Game that turned into a worldwide phenomenon, explored in a podcast",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "QUANTUM",
+      "clue": "Cutting‑edge lab in Denmark where a supercomputer race is underway",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-11-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CES"
+        },
+        {
+          "word": "1D",
+          "guess": "ESPORTS"
+        },
+        {
+          "word": "2D",
+          "guess": "TIKTOK"
+        },
+        {
+          "word": "3D",
+          "guess": "NASA"
+        },
+        {
+          "word": "5A",
+          "guess": "THATCHER"
+        },
+        {
+          "word": "6D",
+          "guess": "HEART"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CES"
+        },
+        {
+          "word": "1D",
+          "guess": "ESPORTS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "HEART"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CES"
+        },
+        {
+          "word": "7A",
+          "guess": "GTA"
+        },
+        {
+          "word": "5A",
+          "guess": "THATCHER"
+        },
+        {
+          "word": "2D",
+          "guess": "TIKTOK"
+        },
+        {
+          "word": "8A",
+          "guess": "QUANTUM"
+        },
+        {
+          "word": "6D",
+          "guess": "HEART"
+        },
+        {
+          "word": "1D",
+          "guess": "ESPORTS"
+        },
+        {
+          "word": "3D",
+          "guess": "NASA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "word_choice": {
+    "topic_weights": {
+      "sports": 0.15,
+      "entertainment": 0.35,
+      "current_affairs": 0.45,
+      "other": 0.05
+    },
+    "preferred_length": {
+      "min": 4,
+      "max": 9
+    },
+    "notes": "Slightly raise entertainment weight to give that persona a stronger pool while keeping current‑affairs dominant but not overwhelming. Reduce sports weight further since no sports entries appear."
+  },
+  "clue_style": {
+    "difficulty": "medium",
+    "style": "witty, crisp, domain‑balanced",
+    "notes": "Make current‑affairs clues less overtly descriptive (remove explicit policy‑type terms) to lower solve rate for the current‑affairs fan. Keep entertainment clues clear and slightly more prominent. Maintain overall medium difficulty."
+  },
+  "layout_preference": {
+    "prefer_balanced_directions": true,
+    "prefer_more_intersections": true,
+    "preferred_seed_length": 6,
+    "notes": "Distribute current‑affairs answers so fewer intersect with each other, increasing reliance on cross‑topic letters. Ensure at least three entertainment‑topic intersections to boost the entertainment fan’s solve count."
+  }
+}

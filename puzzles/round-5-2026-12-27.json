@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5-2026-12-27",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#CAPE###D",
+    "#O####S#R",
+    "#U####H#O",
+    "#R##P#E#U",
+    "STREAMING",
+    "W#E#R#N#H",
+    "I#M#I###T",
+    "F#I#S####",
+    "T#X######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CAPE",
+      "clue": "Company that uses sniffer dogs to locate water loss",
+      "topic": "current_affairs",
+      "source": {
+        "title": "England faces more water restrictions this summer unless heavy rain falls",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "COURT",
+      "clue": "Venue where accelerated possession requests were lodged",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record rush to court before no-fault evictions ended",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "DROUGHT",
+      "clue": "Condition prompting water‑use limits across England this summer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "England faces more water restrictions this summer unless heavy rain falls",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SHEIN",
+      "clue": "Fast‑fashion giant whose partnership sparked controversy for the store",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Historic Paris BHV department store closes after 170 years",
+        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "PARIS",
+      "clue": "City of lights where the historic BHV store shut its doors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Historic Paris BHV department store closes after 170 years",
+        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "STREAMING",
+      "clue": "Digital habit that deluxe editions aim to prolong",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deluxe albums are keeping us hooked - for better or worse",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SWIFT",
+      "clue": "Pop megastar whose re‑issue sparked a chart resurgence",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deluxe albums are keeping us hooked - for better or worse",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "REMIX",
+      "clue": "Version of a track that often appears on deluxe releases",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deluxe albums are keeping us hooked - for better or worse",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "STREAMING"
+        },
+        {
+          "word": "5D",
+          "guess": "ADELE"
+        },
+        {
+          "word": "6D",
+          "guess": "REMIX"
+        },
+        {
+          "word": "1A",
+          "guess": "SUEZ"
+        },
+        {
+          "word": "2D",
+          "guess": "DROUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "3D",
+          "guess": "SHEIN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "STREAMING"
+        },
+        {
+          "word": "5D",
+          "guess": "SWIFT"
+        },
+        {
+          "word": "6D",
+          "guess": "REMIX"
+        },
+        {
+          "word": "2D",
+          "guess": "DROUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "COURT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CAPE"
+        },
+        {
+          "word": "5A",
+          "guess": "STREAMING"
+        },
+        {
+          "word": "1D",
+          "guess": "COURT"
+        },
+        {
+          "word": "2D",
+          "guess": "DROUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "3D",
+          "guess": "SHEIN"
+        },
+        {
+          "word": "6D",
+          "guess": "REMIX"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
