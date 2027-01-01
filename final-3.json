@@ -129,21 +129,120 @@
   "plays": [
     {
       "persona": "sports_fan",
-      "attempts": [],
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MCG"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "4D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "6A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "STUPID"
+        },
+        {
+          "word": "5D",
+          "guess": "DALAI"
+        },
+        {
+          "word": "1D",
+          "guess": "RAFT"
+        },
+        {
+          "word": "2D",
+          "guess": "SMALL"
+        }
+      ],
       "gave_up": false,
-      "words_solved": 0
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
-      "attempts": [],
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MCG"
+        },
+        {
+          "word": "4D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5D",
+          "guess": "DALAI"
+        },
+        {
+          "word": "8A",
+          "guess": "STUPID"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "1D",
+          "guess": "RAFT"
+        },
+        {
+          "word": "2D",
+          "guess": "SMALL"
+        }
+      ],
       "gave_up": false,
-      "words_solved": 0
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
-      "attempts": [],
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MCG"
+        },
+        {
+          "word": "8A",
+          "guess": "STUPID"
+        },
+        {
+          "word": "4D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5D",
+          "guess": "DALAI"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "1D",
+          "guess": "BOAT"
+        },
+        {
+          "word": "2D",
+          "guess": "TAXIB"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
       "gave_up": false,
-      "words_solved": 0
+      "words_solved": 6
     }
   ]
 }

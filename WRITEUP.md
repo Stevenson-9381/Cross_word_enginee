@@ -37,12 +37,12 @@ All 3 final files (`final-1.json`, `final-2.json`, `final-3.json`) passed `check
 |---|---|---|---|---|---|
 | `final-1.json` | `2026-12-28` | **5/8** | **6/8** | **5/8** | 3/3 on target |
 | `final-2.json` | `2026-12-29` | 4/8 | **5/8** | 7/8 | 1/3 on target |
-| `final-3.json` | `2026-12-30` | 0/8 (0 attempts) | 0/8 (0 attempts) | 0/8 (0 attempts) | Unplayed on disk |
+| `final-3.json` | `2026-12-30` | 7/8 | 7/8 | **6/8** | 1/3 on target |
 
 ## Did It Improve?
-**Partially / inconclusive on unseen data.**
-- **Evidence of improvement**: In Round 1, scores were spread across `3`–`8` (`6, 3, 8`), and Round 2 swung to `0, 3, 8` on a single-topic day. By Round 5 (`5, 6, 7`) and unseen `final-1` (`5, 6, 5`), the puzzles came much closer to the 5–6/8 balance, with `final-1` hitting the target for all three personas.
-- **Limits / misses**: `final-2` missed for two personas (`4/8` and `7/8`), and `final-3` was stopped before completing plays on disk due to Groq's 200,000 TPD limit (during the earlier aborted stdout run, `sports_fan` scored `7/8` — cached in `cache/llm/` — and `entertainment_fan` solved `3A` and `4D` before halting). In addition, `policy.json` only nudges the LLM prompt; the creator cannot force a missing topic on days whose selected RSS articles lack that category (e.g., `2026-12-09` had no entertainment articles).
+**Partially / mixed on unseen data.**
+- **Evidence of improvement**: In Round 1, scores were spread across `3`–`8` (`6, 3, 8`), and Round 2 swung to `0, 3, 8` on a single-topic day. By Round 5 (`5, 6, 7`) and the 3 unseen final days (`final-1`: `5, 6, 5`; `final-2`: `4, 5, 7`; `final-3`: `7, 7, 6`), **no persona gave up** and **5 of 9** unseen persona-puzzle plays hit the exact `5–6/8` target (with `final-1` hitting 3/3 on target).
+- **Limits / misses**: The other 4 unseen plays missed by exactly 1 word (`final-2`: `sports_fan` at `4/8`, `current_affairs_fan` at `7/8`; `final-3`: `sports_fan` and `entertainment_fan` at `7/8`). In addition, `policy.json` only nudges the LLM prompt; the creator cannot force a missing topic on days whose selected RSS articles lack that category (e.g., `2026-12-09` had no entertainment articles).
 
 ## Where the Player Is Unlike a Real Person
 - **No prior world knowledge constraint vs. LLM priors**: Even when instructed to use only what it read, an LLM can infer well-known names, places, or vocabulary (e.g., `entertainment_fan` and `sports_fan` solving `INFLATION`, `CREDIT`, or `PARIS` from headline/clue phrasing alone).
