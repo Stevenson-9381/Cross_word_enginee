@@ -23,6 +23,28 @@ load_dotenv()
 PERSONAS = ("sports_fan", "entertainment_fan", "current_affairs_fan")
 VALID_TOPICS = {"sports", "entertainment", "current_affairs", "other"}
 MAX_CREATOR_ARTICLE_CHARS = 18000
+MIN_ARTICLE_CHARS = 800
+SKIP_URL_SUBSTRINGS = ("iplayer", "sounds", "videos", "programmes")
+
+
+def filter_articles(articles: list[dict[str, Any]], news_date: str) -> list[dict[str, Any]]:
+    """Keep only full articles (>= 800 chars), non-media URLs, and matching article date."""
+    kept: list[dict[str, Any]] = []
+    for art in articles:
+        text = str(art.get("text", "")).strip()
+        url = str(art.get("url", "")).strip()
+        art_date = str(art.get("date", "")).strip()
+        if len(text) < MIN_ARTICLE_CHARS:
+            continue
+        url_lower = url.lower()
+        if any(token in url_lower for token in SKIP_URL_SUBSTRINGS):
+            continue
+        if not url.startswith("http"):
+            continue
+        if art_date != news_date:
+            continue
+        kept.append(art)
+    return kept
 
 
 def map_category_to_topic(category: str) -> str:
@@ -115,6 +137,9 @@ def validate_candidates(
             continue
 
         art = articles[idx]
+        art_date = str(art.get("date", "")).strip()
+        if art_date != news_date:
+            continue
         haystack = f"{art.get('title', '')}\n{art.get('text', '')}"
         if not re.search(rf"(?<![A-Za-z]){re.escape(answer)}(?![A-Za-z])", haystack, re.IGNORECASE):
             continue
@@ -136,7 +161,7 @@ def validate_candidates(
                 "source": {
                     "title": str(art.get("title", "")).strip(),
                     "url": url,
-                    "published_date": news_date,
+                    "published_date": art_date,
                 },
             }
         )
@@ -157,10 +182,22 @@ def create_puzzle_for_date(
     if not all_articles:
         raise RuntimeError(f"No articles found in {news_path}")
 
+    eligible_articles = filter_articles(all_articles, news_date)
+    if len(eligible_articles) < len(all_articles):
+        print(
+            f"Filtered {len(all_articles) - len(eligible_articles)} article(s) "
+            f"(<{MIN_ARTICLE_CHARS} chars, media URL, or date mismatch)."
+        )
+    if not eligible_articles:
+        raise RuntimeError(f"No eligible articles remain for {news_date} after filtering.")
+
     # Keep fewer FULL articles (never cut short) so prompt fits under TPM limits.
-    articles = select_full_articles(all_articles, max_chars=MAX_CREATOR_ARTICLE_CHARS)
-    if len(articles) < len(all_articles):
-        print(f"Selected {len(articles)}/{len(all_articles)} full articles for {news_date} to fit token budget.")
+    articles = select_full_articles(eligible_articles, max_chars=MAX_CREATOR_ARTICLE_CHARS)
+    if len(articles) < len(eligible_articles):
+        print(
+            f"Selected {len(articles)}/{len(eligible_articles)} full articles for "
+            f"{news_date} to fit token budget."
+        )
 
     policy = json.loads(policy_path.read_text(encoding="utf-8"))
 

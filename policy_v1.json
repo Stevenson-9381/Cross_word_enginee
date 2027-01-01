@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "word_choice": {
+    "topic_weights": {
+      "sports": 0.3,
+      "entertainment": 0.3,
+      "current_affairs": 0.35,
+      "other": 0.05
+    },
+    "preferred_length": {
+      "min": 4,
+      "max": 8
+    },
+    "notes": "Choose concrete, recognizable single words directly from the article text. Avoid obscure acronyms, fragments, and overly generic words."
+  },
+  "clue_style": {
+    "difficulty": "medium",
+    "style": "witty, crisp, news-grounded",
+    "notes": "Write fun clues with one clear answer rooted in the article. Never include the answer word or its exact root letters consecutively. Keep clues concise (under 18 words)."
+  },
+  "layout_preference": {
+    "prefer_balanced_directions": true,
+    "prefer_more_intersections": false,
+    "preferred_seed_length": 6
+  }
+}

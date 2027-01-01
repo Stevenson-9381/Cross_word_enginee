@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "###B#####",
+    "S##O##MCG",
+    "M##A#D#H#",
+    "AUSTRALIA",
+    "L#M##L#N#",
+    "L#I##A#A#",
+    "#STUPID##",
+    "##H######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "BOAT",
+      "clue": "Vessel type used by migrants in the Channel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New UK-funded French task force to target small boat crossings from remote spots",
+        "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SMALL",
+      "clue": "Descriptor for the boats the task force targets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New UK-funded French task force to target small boat crossings from remote spots",
+        "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "MCG",
+      "clue": "Iconic Melbourne stadium hosting the Boxing Day Test",
+      "topic": "sports",
+      "source": {
+        "title": "'We'll see if I come back' - Smith's uncertain future",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "CHINA",
+      "clue": "Country that will still screen the film despite the premiere cancel",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "DALAI",
+      "clue": "Title of the Tibetan leader mentioned in the design note",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AUSTRALIA",
+      "clue": "Country defending its home turf in the series",
+      "topic": "sports",
+      "source": {
+        "title": "'We'll see if I come back' - Smith's uncertain future",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SMITH",
+      "clue": "Australian batsman pondering a return to the MCG",
+      "topic": "sports",
+      "source": {
+        "title": "'We'll see if I come back' - Smith's uncertain future",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "STUPID",
+      "clue": "How the AI boss described humans",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MCG"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "4D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "6A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "STUPID"
+        },
+        {
+          "word": "5D",
+          "guess": "DALAI"
+        },
+        {
+          "word": "1D",
+          "guess": "RAFT"
+        },
+        {
+          "word": "2D",
+          "guess": "SMALL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MCG"
+        },
+        {
+          "word": "4D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5D",
+          "guess": "DALAI"
+        },
+        {
+          "word": "8A",
+          "guess": "STUPID"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "1D",
+          "guess": "RAFT"
+        },
+        {
+          "word": "2D",
+          "guess": "SMALL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MCG"
+        },
+        {
+          "word": "8A",
+          "guess": "STUPID"
+        },
+        {
+          "word": "4D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5D",
+          "guess": "DALAI"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "1D",
+          "guess": "BOAT"
+        },
+        {
+          "word": "2D",
+          "guess": "TAXIB"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

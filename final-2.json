@@ -2,24 +2,24 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-29",
   "grid": [
-    "DEBT#####",
-    "R########",
-    "O####D#B#",
-    "N##J#E#U#",
-    "EISENBERG",
-    "###S#U#N#",
-    "NEWS#T#H#",
-    "###E###A#",
-    "####TRUMP"
+    "#S#G#CUBA",
+    "#T#E###R#",
+    "CALLISTER",
+    "#F#L###W#",
+    "#F#I#N###",
+    "###N#O###",
+    "###GOLDEN",
+    "#####A###",
+    "MORTON###"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "DEBT",
-      "clue": "Liability that the owner offered to write off",
+      "col": 2,
+      "answer": "STAFF",
+      "clue": "Employees numbering about three thousand at the chain",
       "topic": "current_affairs",
       "source": {
         "title": "Discount retailer Poundstretcher on brink of administration",
@@ -28,40 +28,26 @@
       }
     },
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 1,
-      "answer": "DRONE",
-      "clue": "Unmanned craft the U.S. claimed to target in Cuba",
-      "topic": "current_affairs",
-      "source": {
-        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "DEBUT",
-      "clue": "First effort that sparked a writer’s criticism",
-      "topic": "entertainment",
+      "row": 1,
+      "col": 4,
+      "answer": "GELLING",
+      "clue": "Man who spent two years couch‑hopping before finding a home",
+      "topic": "current_affairs",
       "source": {
-        "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-        "url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
+        "title": "Man who sofa surfed for two years calls for housing action",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 8,
-      "answer": "BURNHAM",
-      "clue": "Premier who said the UK lacks proof to back the attack",
+      "id": "3A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "CUBA",
+      "clue": "Island nation at the centre of the disputed strike",
       "topic": "current_affairs",
       "source": {
         "title": "UK 'can't support' US strikes on Cuba, says Burnham",
@@ -72,56 +58,70 @@
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "JESSE",
-      "clue": "Actor who called a script ‘dumb’",
-      "topic": "entertainment",
+      "row": 1,
+      "col": 8,
+      "answer": "BREW",
+      "clue": "Manager who described hidden homelessness as a persistent struggle",
+      "topic": "current_affairs",
       "source": {
-        "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-        "url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
+        "title": "Man who sofa surfed for two years calls for housing action",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
+      "row": 3,
       "col": 1,
-      "answer": "EISENBERG",
-      "clue": "Surname of the writer behind the criticized debut",
-      "topic": "entertainment",
+      "answer": "CALLISTER",
+      "clue": "New housing minister hopeful for a better future",
+      "topic": "current_affairs",
       "source": {
-        "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-        "url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
+        "title": "Man who sofa surfed for two years calls for housing action",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "NEWS",
-      "clue": "Current‑affairs‑flavoured satire programme mentioned in the list",
-      "topic": "sports",
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "NOLAN",
+      "clue": "Director hailed as a master of cinema in the interview",
+      "topic": "entertainment",
       "source": {
-        "title": "The Superstars - 1976",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m0035zl0/the-superstars?at_mid=kkjJGeakfG&at_campaign=the_superstars_sport_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=p0b046qx&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=the_superstars_sport_rail&at_bbc_team=BBC&at_creation=the_superstars_sport_rail",
+        "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+        "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 5,
-      "answer": "TRUMP",
-      "clue": "Former U.S. president who justified the Havana operation",
-      "topic": "current_affairs",
+      "row": 7,
+      "col": 4,
+      "answer": "GOLDEN",
+      "clue": "Type of Globe nomination the actress received",
+      "topic": "entertainment",
       "source": {
-        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+        "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+        "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MORTON",
+      "clue": "Surname of the actress playing Circe",
+      "topic": "entertainment",
+      "source": {
+        "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+        "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     }
@@ -131,118 +131,106 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "DRONE"
+          "word": "3A",
+          "guess": "CUBA"
         },
         {
-          "word": "1A",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": "EISENBERG"
-        },
-        {
-          "word": "6A",
-          "guess": "HIGN"
+          "word": "8A",
+          "guess": "MORTON"
         },
         {
           "word": "4D",
-          "guess": "JESSE"
+          "guess": "BOSS"
         },
         {
-          "word": "7A",
-          "guess": "OBAMA"
+          "word": "1D",
+          "guess": "POUND"
         },
         {
           "word": "2D",
-          "guess": "DEBUT"
-        },
-        {
-          "word": "3D",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 4
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "JESSE"
+          "word": "6D",
+          "guess": "NOLAN"
         },
         {
-          "word": "5A",
-          "guess": "EISENBERG"
-        },
-        {
-          "word": "1D",
-          "guess": "DRONE"
+          "word": "8A",
+          "guess": "MORTON"
         },
         {
           "word": "7A",
-          "guess": "BIDEN"
+          "guess": "GOLDEN"
+        },
+        {
+          "word": "3A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "1D",
+          "guess": "POUND"
         },
         {
           "word": "2D",
-          "guess": "DEBUT"
-        },
-        {
-          "word": "1A",
-          "guess": "DEBT"
-        },
-        {
-          "word": "6A",
           "guess": ""
         },
         {
-          "word": "3D",
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 5
+      "gave_up": true,
+      "words_solved": 4
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "DEBT"
+          "word": "3A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "8A",
+          "guess": "MORTON"
         },
         {
           "word": "1D",
-          "guess": "DRONE"
-        },
-        {
-          "word": "3D",
-          "guess": "BURNHAM"
-        },
-        {
-          "word": "4D",
-          "guess": "JESSE"
-        },
-        {
-          "word": "5A",
-          "guess": "EISENBERG"
-        },
-        {
-          "word": "7A",
-          "guess": "TRUMP"
+          "guess": "STAFF"
         },
         {
           "word": "2D",
+          "guess": "SOFASUR"
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "6A",
-          "guess": "NEWS"
+          "word": "7A",
+          "guess": "RISING"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 3
     }
   ]
 }

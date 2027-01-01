@@ -1,23 +1,24 @@
 # Crossword Engine That Learns — One-Page Write-Up
 
 ## Goal
-Build a daily news crossword generator that learns from play logs to produce 9×9, 8-word puzzles where each of three fixed personas (`sports_fan`, `entertainment_fan`, `current_affairs_fan`) solves **5 or 6 of 8 words**.
+Build a daily news crossword generator that learns from play logs to produce 9×9, 8-word puzzles where three fixed personas (`sports_fan`, `entertainment_fan`, `current_affairs_fan`) each solve **5 or 6 of 8 words**.
 
-## Key Choices
-- **Publisher RSS + full-text extraction**: `collect_news.py` uses BBC, The Hindu, and Ars Technica RSS feeds (no Google News), extracts full article text with `trafilatura`, groups by IST date, and never overwrites an existing date file.
-- **Keep fewer full articles instead of truncating**: To stay within Groq's 8,000 tokens/minute limit (`openai/gpt-oss-120b`), `select_full_articles` drops extra articles round-robin by category while keeping every selected article intact.
-- **Custom backtracking grid solver**: `grid_maker.py` places 8 connected `A–Z` words (3–9 letters) with empty boundary cells and empty perpendicular neighbors around newly filled cells so no accidental words form. Seed order, direction balance, and intersection preference read from `policy.json`.
-- **Strict grounding before grid placement**: `creator_agent.py` rejects any LLM candidate whose answer is not a whole-word match inside its cited article's title/text, contains the answer letters inside the clue, or lacks a valid URL/date (`published_date == news_date`).
-- **Fixed, isolated player + caching**: `player_agent.py` keeps the same `SYSTEM_PROMPT`, model (`openai/gpt-oss-120b`), and `TEMPERATURE = 0.0` with no memory between puzzles. `llm_client.py` caches responses by SHA-256 hash in `cache/llm/` so reruns and resumes do not re-spend tokens.
+## Key Choices & What Was Rejected
+- **Publisher RSS + full-text extraction**: `collect_news.py` uses BBC, The Hindu, and Ars Technica RSS feeds (Google News rejected), extracts full text with `trafilatura`, saves one file per IST date, and never overwrites existing dates.
+- **Keep fewer full articles instead of cutting them**: To fit Groq's 8,000 TPM limit (`openai/gpt-oss-120b`), `select_full_articles` drops extra articles round-robin by category while keeping every chosen article intact.
+- **Backtracking 9×9 solver (`grid_maker.py`)**: Places 8 connected `A–Z` words (3–9 letters) with empty boundary cells and empty perpendicular neighbors around new cells so no accidental words form. Single-seed row-4 placement was rejected after failing on 24 sample words.
+- **Strict grounding (`creator_agent.py`)**: Rejects candidates not appearing as whole words in their cited article, clues containing the answer letters, or missing/mismatched URLs or dates. Strict `response_format: json_object` on `gpt-oss-120b` was rejected after returning `json_validate_failed`.
+- **Fixed player + disk cache (`player_agent.py`, `llm_client.py`)**: Same `SYSTEM_PROMPT`, model (`openai/gpt-oss-120b`), and `TEMPERATURE = 0.0` with no memory between puzzles. Responses are cached by SHA-256 hash in `cache/llm/`.
 
-## What Was Rejected
-- **Google News RSS and truncated articles**: Excluded in favor of publishers' own feeds and complete article text.
-- **Single-seed middle-row placement**: Initial grid solver failed on 24 sample words when seeding only the longest word across row 4; varying seed words, directions, and rows solved it cleanly.
-- **Strict `response_format: json_object` on `gpt-oss-120b`**: Returned `json_validate_failed` with empty output; switched to fenced-JSON extraction with parse retries.
-- **Swallowing API quota errors in `player_agent.py`**: In Round 4, catching Groq `429` errors recorded fake empty guesses (`current_affairs_fan=0`). Fixed before Round 5 to re-raise API/quota errors cleanly.
-- **Any UI, database, auth, API server, Docker, or extra personas**: Kept strictly to Python 3.11 and plain JSON/JSONL files.
+## Changes Disclosed After Review
+- `improve.py` now creates a new `runs/<timestamp>/` folder seeded from recovered `policy_v1.json`, supports `--resume`, and stops before updating policy if `check_puzzle.py` fails. Root `policy.json` (v6) and `improvement_log.jsonl` were kept untouched.
+- `creator_agent.py` now skips articles under 800 characters, skips `iplayer`/`sounds`/`videos`/`programmes` URLs, uses each article's own `date`, and rejects date mismatches.
+- `player_agent.py` now retries failed turns and stops instead of recording errors as empty guesses (`SYSTEM_PROMPT`, model, and temperature unchanged).
+- **Token-limit difference**: **Rounds 1–5 ran with `MAX_COMPLETION_TOKENS = 512`**, while **the 3 final puzzles ran with `1024`** because truncated empty-JSON replies were recorded as misses. Logs show **0** truncation/429-recorded errors in Rounds 1, 2, 3, and 5; **Round 4** logged **1 empty-JSON error (`2A`) and 11 Groq `429` TPD errors** recorded as empty guesses. Replaying `final-1.json` at `1024` reused cached turns from its prior `512` run.
+- Added `requirements.txt` and updated `README.md` so test commands write to untracked paths under `runs/`.
+- Archived prior finals to `archive/final-{1,2,3}-old.json`, then regenerated `final-3.json` (`2026-12-31`) and `final-2.json` (`2026-12-29`) using frozen `policy.json` (v6).
 
-## What the Creator Learned (5 Rounds, `improvement_log.jsonl`)
+## What the Creator Learned (Original 5 Rounds, `improvement_log.jsonl`)
 | Round | Date | Topics (of 8) | `sports_fan` | `entertainment_fan` | `current_affairs_fan` | Policy |
 |---|---|---|---|---|---|---|
 | 1 | `2026-11-28` | ent 2, ca 5, other 1 | 6/8 | 3/8 | 8/8 | v1 → v2 |
@@ -26,26 +27,27 @@ Build a daily news crossword generator that learns from play logs to produce 9×
 | 4 | `2026-12-26` | ca 7, ent 1 | 2/8 (gave up) | 0/8 (gave up) | 0/8 (gave up)* | v4 → v5 |
 | 5 | `2026-12-27` | ca 5, ent 3 | **5/8** | **6/8** | 7/8 | v5 → v6 |
 
-*\*Round 4's `current_affairs_fan` turns all hit Groq's 200,000 tokens/day (TPD) limit (`Used 198569 / 200000`) and recorded empty guesses before the error-handling fix.*
+*\*Round 4 suffered 1 empty-JSON error and 11 Groq `429` TPD errors recorded as empty guesses.*
 
-Across the 5 rounds, the reflector updated `policy.json` (`v1` → `v6`) primarily by shifting topic weights in response to whichever persona overshot or undershot 5–6/8, adjusting clue directness, and tuning intersection preference. On Round 5, two personas landed inside 5–6/8 (`5/8` and `6/8`) and the third was 1 word over (`7/8`).
+The reflector mainly shifted topic weights, clue directness, and intersection preferences based on which personas overshot or undershot `5–6/8`.
 
-## Final Unseen Results (Frozen `policy.json` v6)
-All 3 final files (`final-1.json`, `final-2.json`, `final-3.json`) passed `check_puzzle.py` structurally, and none of their dates were used in development or training:
+## Final Results (Frozen `policy.json` v6, `MAX_COMPLETION_TOKENS = 1024`)
+All three active finals pass `check_puzzle.py` with non-empty attempts for every persona:
 
 | File | Date | `sports_fan` | `entertainment_fan` | `current_affairs_fan` | Target (5–6/8) |
 |---|---|---|---|---|---|
 | `final-1.json` | `2026-12-28` | **5/8** | **6/8** | **5/8** | 3/3 on target |
-| `final-2.json` | `2026-12-29` | 4/8 | **5/8** | 7/8 | 1/3 on target |
-| `final-3.json` | `2026-12-30` | 7/8 | 7/8 | **6/8** | 1/3 on target |
+| `final-2.json` | `2026-12-29` | 2/8 (gave up) | 4/8 (gave up) | 3/8 | 0/3 on target |
+| `final-3.json` | `2026-12-31` | **5/8** | **6/8** | 8/8 | 2/3 on target |
 
-## Did It Improve?
-**Partially / mixed on unseen data.**
-- **Evidence of improvement**: In Round 1, scores were spread across `3`–`8` (`6, 3, 8`), and Round 2 swung to `0, 3, 8` on a single-topic day. By Round 5 (`5, 6, 7`) and the 3 unseen final days (`final-1`: `5, 6, 5`; `final-2`: `4, 5, 7`; `final-3`: `7, 7, 6`), **no persona gave up** and **5 of 9** unseen persona-puzzle plays hit the exact `5–6/8` target (with `final-1` hitting 3/3 on target).
-- **Limits / misses**: The other 4 unseen plays missed by exactly 1 word (`final-2`: `sports_fan` at `4/8`, `current_affairs_fan` at `7/8`; `final-3`: `sports_fan` and `entertainment_fan` at `7/8`). In addition, `policy.json` only nudges the LLM prompt; the creator cannot force a missing topic on days whose selected RSS articles lack that category (e.g., `2026-12-09` had no entertainment articles).
+*(Archived prior runs: `final-2-old.json` scored `4/5/7`; `final-3-old.json` scored `7/7/6`.)*
+
+## Clue Fact-Check & Did It Improve?
+- **Fact-check (24 clues checked against source text)**: `final-1.json` — 8/8 supported (`2D`'s clue mentions `thavil`, the answer to `1A`). `final-2.json` — 7/8 clean; `5A` (`CALLISTER`) attributes hopefulness to the minister, whereas the article quotes charity manager Karl Brew saying it. `final-3.json` — 6/8 precise; `5D` (`CARS`) and `6D` (`TRUMP`) over-generalize to "four-wheeled items" / "foreign autos" rather than specifically Chinese cars.
+- **Improvement is NOT proven.** Only 5 of 9 active final persona-puzzle plays hit `5–6/8` (`final-1`: 3/3, `final-2`: 0/3, `final-3`: 2/3). Results swung sharply by day's article mix and obscurity (`2/4/3` on `2026-12-29` vs. `5/6/8` on `2026-12-31`), and `policy.json` only nudges prompts without enforcing missing topics.
 
 ## Where the Player Is Unlike a Real Person
-- **No prior world knowledge constraint vs. LLM priors**: Even when instructed to use only what it read, an LLM can infer well-known names, places, or vocabulary (e.g., `entertainment_fan` and `sports_fan` solving `INFLATION`, `CREDIT`, or `PARIS` from headline/clue phrasing alone).
-- **No right/wrong feedback, yet deterministic passing**: Real solvers feel stuck, revisit earlier clues, and erase conflicting crossing letters. Here each word is attempted at most once in order, and crossing letters come blindly from prior guesses.
-- **Token-budget artifacts**: On long-context turns, `gpt-oss-120b` occasionally consumed its completion budget in reasoning and returned empty JSON, turning a solvable word into an empty miss.
-- **No genuine taste or fun signal**: The player only measures solvability (correct/wrong), not whether a clue is witty, fair, or unambiguous.
+- **LLM priors leak across topics**: Even told to use only what it read, the player solves outside-topic clues like `INFLATION`, `CREDIT`, `CARS`, `TRUMP`, and `COPPER` from general knowledge and clue phrasing.
+- **No backtracking or feedback**: Each word is attempted once in order; crossing letters come blindly from prior guesses without erasing conflicts.
+- **No fun/fairness signal**: Scores measure solvability only, not clue wit or ambiguity.
+- **Reasoning/token artifacts**: Truncated completions at `512` tokens previously created empty misses that do not reflect human inability.

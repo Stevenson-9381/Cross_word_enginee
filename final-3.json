@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-3",
-  "news_date": "2026-12-30",
+  "news_date": "2026-12-31",
   "grid": [
     "#########",
-    "###B#####",
-    "S##O##MCG",
-    "M##A#D#H#",
-    "AUSTRALIA",
-    "L#M##L#N#",
-    "L#I##A#A#",
-    "#STUPID##",
-    "##H######"
+    "G###H####",
+    "L#THEME##",
+    "A###N####",
+    "SECURITY#",
+    "S#A#Y#R#T",
+    "E#R###U#O",
+    "S#S###M#U",
+    "###COPPER"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 2,
-      "col": 4,
-      "answer": "BOAT",
-      "clue": "Vessel type used by migrants in the Channel",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "GLASSES",
+      "clue": "Eyewear famously broken during a past victory celebration",
+      "topic": "sports",
       "source": {
-        "title": "New UK-funded French task force to target small boat crossings from remote spots",
-        "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "SMALL",
-      "clue": "Descriptor for the boats the task force targets",
+      "row": 2,
+      "col": 5,
+      "answer": "HENRY",
+      "clue": "Victim whose name heads the tragic headline",
       "topic": "current_affairs",
       "source": {
-        "title": "New UK-funded French task force to target small boat crossings from remote spots",
-        "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+        "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 7,
-      "answer": "MCG",
-      "clue": "Iconic Melbourne stadium hosting the Boxing Day Test",
-      "topic": "sports",
+      "col": 3,
+      "answer": "THEME",
+      "clue": "Melodic hook she hopes to deliver for a secret agent",
+      "topic": "entertainment",
       "source": {
-        "title": "'We'll see if I come back' - Smith's uncertain future",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+        "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 8,
-      "answer": "CHINA",
-      "clue": "Country that will still screen the film despite the premiere cancel",
-      "topic": "entertainment",
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SECURITY",
+      "clue": "What the new vehicle act aims to protect",
+      "topic": "current_affairs",
       "source": {
-        "title": "New Dune film to be released in China despite cancellation of premiere",
-        "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 6,
-      "answer": "DALAI",
-      "clue": "Title of the Tibetan leader mentioned in the design note",
-      "topic": "entertainment",
+      "row": 5,
+      "col": 3,
+      "answer": "CARS",
+      "clue": "Four‑wheeled items now barred from U.S. showrooms",
+      "topic": "current_affairs",
       "source": {
-        "title": "New Dune film to be released in China despite cancellation of premiere",
-        "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
+      "id": "6D",
+      "direction": "down",
       "row": 5,
-      "col": 1,
-      "answer": "AUSTRALIA",
-      "clue": "Country defending its home turf in the series",
-      "topic": "sports",
+      "col": 7,
+      "answer": "TRUMP",
+      "clue": "Executive who inked a ban on foreign autos",
+      "topic": "current_affairs",
       "source": {
-        "title": "'We'll see if I come back' - Smith's uncertain future",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "7D",
       "direction": "down",
-      "row": 5,
-      "col": 3,
-      "answer": "SMITH",
-      "clue": "Australian batsman pondering a return to the MCG",
-      "topic": "sports",
+      "row": 6,
+      "col": 9,
+      "answer": "TOUR",
+      "clue": "Live‑show circuit she hopes to embark on soon",
+      "topic": "entertainment",
       "source": {
-        "title": "'We'll see if I come back' - Smith's uncertain future",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+        "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "STUPID",
-      "clue": "How the AI boss described humans",
+      "row": 9,
+      "col": 4,
+      "answer": "COPPER",
+      "clue": "Metal slated for a fresh import duty hike",
       "topic": "current_affairs",
       "source": {
-        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-30"
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
       }
     }
   ],
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "MCG"
-        },
-        {
-          "word": "7D",
-          "guess": "SMITH"
-        },
-        {
-          "word": "4D",
-          "guess": "CHINA"
-        },
-        {
-          "word": "6A",
-          "guess": "AUSTRALIA"
-        },
-        {
-          "word": "8A",
-          "guess": "STUPID"
+          "word": "1D",
+          "guess": "GLASSES"
         },
         {
           "word": "5D",
-          "guess": "DALAI"
-        },
-        {
-          "word": "1D",
-          "guess": "RAFT"
+          "guess": "CARS"
         },
         {
           "word": "2D",
-          "guess": "SMALL"
+          "guess": "NOWAK"
+        },
+        {
+          "word": "6D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7D",
+          "guess": "TOUR"
+        },
+        {
+          "word": "8A",
+          "guess": "COPPER"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "3A",
-          "guess": "MCG"
-        },
-        {
-          "word": "4D",
-          "guess": "CHINA"
+          "guess": "THEME"
         },
         {
           "word": "5D",
-          "guess": "DALAI"
-        },
-        {
-          "word": "8A",
-          "guess": "STUPID"
+          "guess": "CARS"
         },
         {
           "word": "7D",
-          "guess": "SMITH"
+          "guess": "TOUR"
         },
         {
-          "word": "6A",
-          "guess": "AUSTRALIA"
+          "word": "6D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "COPPER"
+        },
+        {
+          "word": "4A",
+          "guess": ""
         },
         {
           "word": "1D",
-          "guess": "RAFT"
+          "guess": ""
         },
         {
           "word": "2D",
-          "guess": "SMALL"
+          "guess": "HENRY"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "MCG"
+          "word": "5D",
+          "guess": "CARS"
+        },
+        {
+          "word": "6D",
+          "guess": "TRUMP"
         },
         {
           "word": "8A",
-          "guess": "STUPID"
+          "guess": "COPPER"
         },
         {
-          "word": "4D",
-          "guess": "CHINA"
-        },
-        {
-          "word": "5D",
-          "guess": "DALAI"
-        },
-        {
-          "word": "7D",
-          "guess": "SMITH"
-        },
-        {
-          "word": "1D",
-          "guess": "BOAT"
+          "word": "3A",
+          "guess": "THEME"
         },
         {
           "word": "2D",
-          "guess": "TAXIB"
+          "guess": "HENRY"
         },
         {
-          "word": "6A",
-          "guess": ""
+          "word": "4A",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "7D",
+          "guess": "TOUR"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASSES"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     }
   ]
 }

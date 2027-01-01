@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "THAVIL##K",
+    "#A####V#A",
+    "INFLATION",
+    "#D####O#J",
+    "#S####L#I",
+    "BOOST#I#R",
+    "#N#A##N#A",
+    "#I#W#####",
+    "#CREDIT##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "THAVIL",
+      "clue": "Traditional barrel drum, re‑imagined electronically",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mylai Karthikeyan’s nagaswaram shines in an experimental musical setting",
+        "url": "https://www.thehindu.com/entertainment/music/mylai-karthikeyan-nagaswaram-experimental-chamber-concert-madhuradhwani/article71864873.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HANDSONIC",
+      "clue": "Electronic kit that let the thavil go digital",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mylai Karthikeyan’s nagaswaram shines in an experimental musical setting",
+        "url": "https://www.thehindu.com/entertainment/music/mylai-karthikeyan-nagaswaram-experimental-chamber-concert-madhuradhwani/article71864873.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KANJIRA",
+      "clue": "Small frame drum that added texture",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mylai Karthikeyan’s nagaswaram shines in an experimental musical setting",
+        "url": "https://www.thehindu.com/entertainment/music/mylai-karthikeyan-nagaswaram-experimental-chamber-concert-madhuradhwani/article71864873.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "VIOLIN",
+      "clue": "Stringed companion to the reed in the concert",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mylai Karthikeyan’s nagaswaram shines in an experimental musical setting",
+        "url": "https://www.thehindu.com/entertainment/music/mylai-karthikeyan-nagaswaram-experimental-chamber-concert-madhuradhwani/article71864873.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "INFLATION",
+      "clue": "Rising price pressure that fuels the debate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+        "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BOOST",
+      "clue": "What the union says wages need in 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+        "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "SAWE",
+      "clue": "Kenyan rival who edged out the record‑breaker by seconds",
+      "topic": "sports",
+      "source": {
+        "title": "The athlete who made history 11 seconds too late",
+        "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CREDIT",
+      "clue": "Card that can back‑up a refund claim",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "SAWE"
+        },
+        {
+          "word": "3D",
+          "guess": "KANJIRA"
+        },
+        {
+          "word": "5A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "6A",
+          "guess": "RAISE"
+        },
+        {
+          "word": "4D",
+          "guess": "VIOLIN"
+        },
+        {
+          "word": "8A",
+          "guess": "CREDIT"
+        },
+        {
+          "word": "1A",
+          "guess": "DHOLAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HANDSONIC"
+        },
+        {
+          "word": "5A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "8A",
+          "guess": "CREDIT"
+        },
+        {
+          "word": "4D",
+          "guess": "VIOLIN"
+        },
+        {
+          "word": "1A",
+          "guess": "DHOLAK"
+        },
+        {
+          "word": "6A",
+          "guess": "BOOST"
+        },
+        {
+          "word": "3D",
+          "guess": "KANJIRA"
+        },
+        {
+          "word": "7D",
+          "guess": "SIME"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "6A",
+          "guess": "BOOST"
+        },
+        {
+          "word": "8A",
+          "guess": "CREDIT"
+        },
+        {
+          "word": "3D",
+          "guess": "KANJIRA"
+        },
+        {
+          "word": "4D",
+          "guess": "VIOLIN"
+        },
+        {
+          "word": "7D",
+          "guess": "SIME"
+        },
+        {
+          "word": "1A",
+          "guess": "DHOLAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

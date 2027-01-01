@@ -1,11 +1,13 @@
-"""Self-improvement loop: 5 rounds (create -> play -> analyze -> update policy.json) with resume."""
+"""Self-improvement loop: 5 rounds in runs/<timestamp>/ starting from policy_v1.json."""
 
 from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -21,10 +23,9 @@ DEFAULT_DATES = [
     "2026-12-26",
     "2026-12-27",
 ]
-LOG_PATH = Path("improvement_log.jsonl")
-POLICY_PATH = Path("policy.json")
 NEWS_DIR = Path("data/news")
-PUZZLES_DIR = Path("puzzles")
+RUNS_DIR = Path("runs")
+INITIAL_POLICY_PATH = Path("policy_v1.json")
 
 
 def load_completed_rounds(log_path: Path) -> set[str]:
@@ -93,7 +94,10 @@ def reflect_and_update_policy(
         reasoning_effort="low",
     )
     new_policy = resp.get("new_policy")
-    if not isinstance(new_policy, dict) or not {"word_choice", "clue_style", "layout_preference"} <= set(new_policy):
+    if (
+        not isinstance(new_policy, dict)
+        or not {"word_choice", "clue_style", "layout_preference"} <= set(new_policy)
+    ):
         raise RuntimeError(f"Reflector returned invalid policy JSON: {list(resp.keys())}")
     new_policy["version"] = int(policy.get("version", 1)) + 1
     what_changed = str(resp.get("what_changed", "")).strip() or "Updated policy weights and notes."
@@ -101,27 +105,54 @@ def reflect_and_update_policy(
     return new_policy, what_changed, why
 
 
-def run_loop(dates: list[str]) -> None:
+def prepare_run_dir(resume_dir: str | None) -> Path:
+    if resume_dir:
+        run_dir = Path(resume_dir)
+        if not run_dir.is_dir():
+            raise FileNotFoundError(f"Resume directory not found: {run_dir}")
+        policy_path = run_dir / "policy.json"
+        if not policy_path.exists():
+            raise FileNotFoundError(f"Missing policy.json in resume directory: {policy_path}")
+        (run_dir / "puzzles").mkdir(parents=True, exist_ok=True)
+        print(f"Resuming run in {run_dir}", flush=True)
+        return run_dir
+
+    if not INITIAL_POLICY_PATH.exists():
+        raise FileNotFoundError(f"Initial v1 policy file not found: {INITIAL_POLICY_PATH}")
+
+    stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    run_dir = RUNS_DIR / stamp
+    (run_dir / "puzzles").mkdir(parents=True, exist_ok=False)
+    shutil.copyfile(INITIAL_POLICY_PATH, run_dir / "policy.json")
+    print(f"Started new run in {run_dir} (seeded from {INITIAL_POLICY_PATH})", flush=True)
+    return run_dir
+
+
+def run_loop(dates: list[str], resume_dir: str | None = None) -> None:
     if len(dates) != 5 or len(set(dates)) != 5:
         raise ValueError("Provide exactly 5 distinct dates for the 5 rounds.")
 
-    PUZZLES_DIR.mkdir(parents=True, exist_ok=True)
-    completed = load_completed_rounds(LOG_PATH)
+    run_dir = prepare_run_dir(resume_dir)
+    policy_path = run_dir / "policy.json"
+    log_path = run_dir / "improvement_log.jsonl"
+    puzzles_dir = run_dir / "puzzles"
+
+    completed = load_completed_rounds(log_path)
 
     for idx, news_date in enumerate(dates, start=1):
         if news_date in completed:
-            print(f"[resume] Round {idx} ({news_date}) already logged in {LOG_PATH}, skipping.", flush=True)
+            print(f"[resume] Round {idx} ({news_date}) already logged in {log_path}, skipping.", flush=True)
             continue
 
         puzzle_id = f"round-{idx}-{news_date}"
-        puzzle_path = PUZZLES_DIR / f"{puzzle_id}.json"
+        puzzle_path = puzzles_dir / f"{puzzle_id}.json"
         print(f"\n=== ROUND {idx}/5: {news_date} ===", flush=True)
 
         # 1. Create (resume if puzzle already created)
         if not puzzle_path.exists():
             puzzle = create_puzzle_for_date(
                 news_date=news_date,
-                policy_path=POLICY_PATH,
+                policy_path=policy_path,
                 news_dir=NEWS_DIR,
                 puzzle_id=puzzle_id,
             )
@@ -141,27 +172,30 @@ def run_loop(dates: list[str]) -> None:
         else:
             print(f"[resume] Reusing existing plays in {puzzle_path}", flush=True)
 
-        # 3. Validate puzzle
+        # 3. Validate puzzle — MUST stop BEFORE updating policy.json if invalid.
         errs = check_puzzle.check(puzzle)
-        check_passed = len(errs) == 0
-        print(f"check_puzzle: {'PASS' if check_passed else 'FAIL'} {puzzle_path}", flush=True)
         if errs:
+            print(f"check_puzzle: FAIL {puzzle_path}", flush=True)
             for e in errs:
                 print(f"  - {e}", flush=True)
+            raise RuntimeError(
+                f"Round {idx} ({news_date}) failed check_puzzle.py; stopping before policy update."
+            )
+        print(f"check_puzzle: PASS {puzzle_path}", flush=True)
 
-        # 4. Read results, reflect, update policy.json
-        policy_before = json.loads(POLICY_PATH.read_text(encoding="utf-8"))
+        # 4. Read results, reflect, update run's policy.json
+        policy_before = json.loads(policy_path.read_text(encoding="utf-8"))
         scores, topic_counts = summarize_results(puzzle)
         policy_after, what_changed, why = reflect_and_update_policy(
             policy_before, puzzle, scores, topic_counts, idx
         )
-        POLICY_PATH.write_text(json.dumps(policy_after, ensure_ascii=False, indent=2), encoding="utf-8")
+        policy_path.write_text(json.dumps(policy_after, ensure_ascii=False, indent=2), encoding="utf-8")
 
         entry = {
             "round": idx,
             "news_date": news_date,
             "puzzle_id": puzzle_id,
-            "check_passed": check_passed,
+            "check_passed": True,
             "scores": scores,
             "topic_counts": topic_counts,
             "policy_version_before": int(policy_before.get("version", 1)),
@@ -169,21 +203,22 @@ def run_loop(dates: list[str]) -> None:
             "what_changed": what_changed,
             "why": why,
         }
-        with LOG_PATH.open("a", encoding="utf-8") as f:
+        with log_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
-        print(f"Updated policy.json v{entry['policy_version_before']} -> v{entry['policy_version_after']}", flush=True)
+        print(f"Updated {policy_path} v{entry['policy_version_before']} -> v{entry['policy_version_after']}", flush=True)
         print(f"  what_changed: {what_changed}", flush=True)
         print(f"  why: {why}", flush=True)
 
-    print(f"\nAll 5 rounds complete. Log saved to {LOG_PATH}")
+    print(f"\nAll 5 rounds complete. Run folder: {run_dir}")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run the 5-round self-improvement loop.")
     parser.add_argument("--dates", nargs=5, default=DEFAULT_DATES, help="Five distinct YYYY-MM-DD dates.")
+    parser.add_argument("--resume", default=None, help="Existing runs/<timestamp> directory to resume.")
     args = parser.parse_args()
-    run_loop(args.dates)
+    run_loop(args.dates, resume_dir=args.resume)
 
 
 if __name__ == "__main__":

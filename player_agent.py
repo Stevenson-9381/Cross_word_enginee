@@ -20,7 +20,7 @@ load_dotenv()
 from llm_client import call_groq_cached, select_full_articles
 
 TEMPERATURE = 0.0
-MAX_COMPLETION_TOKENS = 512
+MAX_COMPLETION_TOKENS = 1024
 SIZE = 9
 MAX_READING_CHARS = 18000
 
@@ -132,13 +132,26 @@ def play_persona(
             "Return JSON: {\"word\": \"<ID>\", \"guess\": \"<GUESS>\"}"
         )
 
-        try:
-            resp = call_groq_turn(user_prompt)
-        except Exception as exc:
-            if "Groq API error" in str(exc) or "GROQ_API_KEY" in str(exc):
+        resp = None
+        last_exc: Exception | None = None
+        for turn_try in range(3):
+            try:
+                resp = call_groq_turn(user_prompt)
+                break
+            except Exception as exc:
+                last_exc = exc
+                if "GROQ_API_KEY" in str(exc) or "Groq API error 429" in str(exc):
+                    raise
+                if turn_try < 2:
+                    print(
+                        f"  [turn retry {turn_try + 1}/2] {exc}; retrying {remaining_ids[0]}...",
+                        flush=True,
+                    )
+                    time.sleep(2.0)
+                    continue
                 raise
-            print(f"  [turn error] {exc}; recording empty guess for {remaining_ids[0]}", flush=True)
-            resp = {"word": remaining_ids[0], "guess": ""}
+        if resp is None:
+            raise RuntimeError(f"Player turn failed after retries: {last_exc}")
 
         chosen_id = str(resp.get("word", "")).strip().upper()
         if chosen_id not in remaining_ids:
