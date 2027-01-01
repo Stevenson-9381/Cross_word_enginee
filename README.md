@@ -22,10 +22,10 @@ Copy-Item .env.example .env
 - `policy.json` — committed v6 policy produced by the original 5-round run (kept untouched).
 - `improvement_log.jsonl` — committed log from the original 5-round run (kept untouched).
 - `creator_agent.py` — takes one day's news JSON + policy JSON, skips articles under 800 chars, media URLs (`iplayer`, `sounds`, `videos`, `programmes`), and article date mismatches (`art["date"] != news_date`), validates whole-word grounding and no answer substring in the clue, and builds a 9×9 puzzle via `grid_maker.py`.
-- `player_agent.py` — fixed player agent (`SYSTEM_PROMPT`, `openai/gpt-oss-120b`, `TEMPERATURE=0.0`, `MAX_COMPLETION_TOKENS=512`, no memory between puzzles) running `sports_fan` (miss limit 3), `entertainment_fan` (limit 4), and `current_affairs_fan` (limit 6). Retries failed turns and stops instead of recording an error as a guess.
+- `player_agent.py` — fixed player agent (`SYSTEM_PROMPT`, `openai/gpt-oss-120b`, `TEMPERATURE=0.0`, `MAX_COMPLETION_TOKENS=1024`, no memory between puzzles; rounds 1–5 originally ran with `512`) running `sports_fan` (miss limit 3), `entertainment_fan` (limit 4), and `current_affairs_fan` (limit 6). Retries failed turns and stops instead of recording an error as a guess.
 - `improve.py` — runs 5 training rounds in a new `runs/<timestamp>/` directory starting from `policy_v1.json` (with its own `policy.json`, `improvement_log.jsonl`, and `puzzles/`). Stops before updating policy if `check_puzzle.py` fails. Supports `--resume runs/<timestamp>`.
 - `check_puzzle.py` & `sample_puzzle.json` — provided validator and schema reference (unchanged).
-- `archive/` — archived prior `final-2.json` and `final-3.json` runs.
+- `archive/` — holds the earlier `final-1.json`, `final-2.json`, and `final-3.json` runs.
 
 ## Run Steps
 ```powershell
@@ -58,4 +58,6 @@ python check_puzzle.py final-1.json final-2.json final-3.json
 
 ## Notes
 - Original committed `policy.json` (v6), `improvement_log.jsonl`, and `final-1.json` are kept untouched.
+- improvement_log.jsonl was produced before the article filter was added, so a fresh run will not reproduce it exactly.
+- The final dates (28, 29, 31 December) were not among the five training dates. final-2 and final-3 were regenerated after a code review.
 - `.env` and `cache/` are listed in `.gitignore`.
